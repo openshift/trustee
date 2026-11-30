@@ -154,7 +154,7 @@ attestation-service = { path = "../attestation-service", default-features = fals
 
 
 [dev-dependencies]
-josekit = "0.10.3"
+josekit = "0.11.0"
 tempfile.workspace = true
 rstest.workspace = true
 reference-value-provider-service.path = "../rvps"
