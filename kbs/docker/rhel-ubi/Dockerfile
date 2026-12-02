@@ -1,5 +1,5 @@
 # Use UBI to build.
-FROM registry.access.redhat.com/ubi9:9.8-1790665138 as builder
+FROM registry.access.redhat.com/ubi9:9.9-1796114847 as builder
 ARG ALIYUN=false
 ARG VAULT=true
 ARG GCP=false
@@ -55,7 +55,7 @@ RUN if [ $(uname -m) = "x86_64" ]; then \
 fi
 
 # Package UBI image.
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.8-1790840388
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796135620
 
 
 # Update packages. Get CVE fixes sooner.
