@@ -22,7 +22,7 @@ permissions: {}
 jobs:
   publish:
     name: Publish multi-arch manifest
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       packages: write  # push multi-arch manifests to GHCR
     strategy:
