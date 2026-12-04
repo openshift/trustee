@@ -44,7 +44,7 @@ COPY . .
 RUN cd tools/trustee-cli && make ARCH=${ARCH} && make ARCH=${ARCH} install
 
 # ubuntu:24.04
-FROM ubuntu@sha256:7c06e91f61fa88c08cc74f7e1b7c69ae24910d745357e0dfe1d2c0322aaf20f9
+FROM ubuntu@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 ARG ARCH=x86_64
 
 WORKDIR /tmp
