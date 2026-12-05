@@ -1,5 +1,5 @@
 # rust:1.95.0
-FROM docker.io/library/rust@sha256:f49565f188ee00bc2a18dd418183f2c5f23ef7d6e691890517ed341a598f67c3 \
+FROM docker.io/library/rust@sha256:b374c4920d0fe1b53f8f6159590c7c9cdfa1ed7e0c1528eee734c82df0e31771 \
     AS builder
 ARG ALIYUN=false
 ARG VAULT=false
