@@ -55,7 +55,7 @@ RUN if [ $(uname -m) = "x86_64" ]; then \
 fi
 
 # Package UBI image.
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796135620
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796253014
 
 
 # Update packages. Get CVE fixes sooner.
