@@ -1,5 +1,5 @@
 # Use UBI to build.
-FROM registry.access.redhat.com/ubi9:9.9-1796198050 as builder
+FROM registry.access.redhat.com/ubi9:9.9-1796882340 as builder
 ARG ALIYUN=false
 ARG VAULT=true
 ARG GCP=false
