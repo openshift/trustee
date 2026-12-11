@@ -54,4 +54,4 @@ assert-json-diff.workspace = true
 rstest.workspace = true
 serial_test.workspace = true
 tokio.workspace = true
-walkdir = "2.3.2"
+walkdir = "3.0.0"
