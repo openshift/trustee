@@ -1,6 +1,6 @@
 # rust:1.95.0
 FROM --platform=${BUILDPLATFORM:-linux/amd64} \
-    docker.io/library/rust@sha256:f49565f188ee00bc2a18dd418183f2c5f23ef7d6e691890517ed341a598f67c3 \
+    docker.io/library/rust@sha256:6b610a3d7898d4531aee71ec90b7ac072f128c323e5719af8ff8a97fd1fbe663 \
     AS builder
 ARG ARCH=x86_64
 ARG ALIYUN=false
